@@ -9,14 +9,14 @@ import org.junit.jupiter.api.Test;
 public class TextBoxTest extends BaseTest {
 
     @Test
-    @DisplayName("Успешная отправка формы Tex Box")
+    @DisplayName("Успешная отправка формы Text Box")
     void fillTextBoxFormTest(){
         new TextBoxPage()
                 .openPage()
                 .setFullName("Anna")
-                .setEmail("Anna@gmail.com")
-                .setAddress("Спб")
+                .setEmail("anna@gmail.com")
+                .setAddress("СПб")
                 .submitForm()
-                .checkResult("Anna", "Anna@gmail.com", "Спб");
+                .checkResult("Anna", "anna@gmail.com", "СПб");
     }
 }
